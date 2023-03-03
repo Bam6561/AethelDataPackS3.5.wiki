@@ -1,7 +1,7 @@
 <h2> Mob Creation </h2>
 
 1. [Document](https://github.com/Bam6561/AethelDatapack/blob/main/aethelMobs.json) details on the mob.
-> Use the `entity` template in the .json file as a reference. Unmodified attributes and empty unique traits should be excluded. Note that Hard difficulty affects mobs' base damage attribute by x1.5.
+> Use the `entity` template in the .json file as a reference. Unmodified attributes and empty unique fields should be excluded. Note that Hard difficulty affects mobs' base damage attribute by x1.5.
 2. [Generate](https://www.gamergeeks.net/apps/minecraft/mob-generator) a summon command for the mob.
 > Set the following attributes for all mobs:
 > * Follow Range: 32
