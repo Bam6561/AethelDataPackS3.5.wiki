@@ -1,4 +1,4 @@
-Headers represent entity folders.
+For each table, the header represents entity folders that contain any associated creature types.
 
 <h3>zombie</h3> 
 
