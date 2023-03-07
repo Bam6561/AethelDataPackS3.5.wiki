@@ -3,6 +3,11 @@ For each table, the header represents entity folders that contain any associated
 ### skeleton
 | Lineage | Type | Variants |
 |:--------|:-----|:---------|
+| bon- | dur | bon-dur, bon-dur2, bon-dur3
+| | dead | bon-dead, bon-dead2, bon-dead3
+| | kers | bon-kers, bon-kers2, bon-kers3
+| | guard | bon-guard, bon-guard2, bon-guard3
+| | king | bon-king, bon-king2, bon-king3
 | rattle | marksman | rattle_marksman, rattle_marksman2, rattle_marksman3
 | | sharpshooter | rattle_sharpshooter, rattle_sharpshooter2, rattle_sharpshooter3
 | | sniper | rattle_sniper, rattle_sniper2, rattle_sniper3
