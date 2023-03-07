@@ -9,11 +9,14 @@
 > Set the following properties for all mobs:
 > * IsBaby: 0 (if the mob has a baby variant and should never spawn as a baby)
 > * CanPickUpLoot: 0
-> * Tags:["`type`"]
+> * Tags:["`group`", "`entity`","`type`"]
+> `group` examples: human, undead, elemental
 
 > Set the following for all mobs without equipment in their respective slots:
 > * HandItems: [{}]
 > * ArmorItems: [{}]
 > * HandDropChances: []
 > * ArmorDropChances: []
+
+> Set a unique item or block in all mobs helmet slot to differentiate their identity from normal mobs.
 3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_summon/functions) the command to the `aethel_summons` namespace.
