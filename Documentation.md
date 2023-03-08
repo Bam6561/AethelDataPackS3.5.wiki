@@ -18,5 +18,5 @@
 > * HandDropChances: []
 > * ArmorDropChances: []
 
-> Set a unique item or block in all mobs helmet slot to differentiate their identity from normal mobs.
+> Set a unique item or block in all mobs' offhand or helmet slot to differentiate their identity from normal mobs.
 3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_summon/functions) the command to the `aethel_summons` namespace.
