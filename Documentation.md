@@ -17,5 +17,7 @@
 > * HandDropChances: []
 > * ArmorDropChances: []
 
-> Set a unique item or block in all mobs' offhand or helmet slot to differentiate their identity from normal mobs.
+> Complete the finishing touches:
+> * Give the mob a unique item or block in their hand, off-hand, or helmet slot to differentiate their identity from normal mobs.
+> * Enchant all equipment with curse of vanishing to prevent items from dropping outside of their predefined loot tables.
 3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_summon/functions) the command to the `aethel_summons` namespace.
