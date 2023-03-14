@@ -1,7 +1,7 @@
 ## Abstract 
 `/function aethel_summon:entity/lineage/type/level`
 
-For more details regarding a mob's statistics and equipment, view the documentation [here](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_summon/functions/aethel_summon.json).
+For more details regarding a mob's statistics and equipment, view the documentation [here](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_summon/aethel_summon.json).
 
 ### skeleton
 | Tier | Type |
