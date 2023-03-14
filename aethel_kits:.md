@@ -1,5 +1,5 @@
 ## Abstract
-`/function aethel_kits:module/package/variant`
+`/function aethel_kits:module/package/type`
 
 For more details regarding a package's contents, click [here](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_kits/aethel_kits.json).
 
