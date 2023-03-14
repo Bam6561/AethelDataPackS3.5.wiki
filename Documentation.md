@@ -22,5 +22,5 @@
 
 > Complete the finishing touches:
 > * Give all mobs a unique item or block in their hand, off-hand, or helmet slot to allow players to differentiate them from normal mobs.
-> * Enchant all mobs' equipment with Curse of Vanishing to prevent extra items from dropping outside of their predefined loot tables.
+> * Enchant all mobs' equipment with Curse of Vanishing to prevent drops outside of assigned loot tables.
 3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_summon/functions) the command to the `aethel_summons` namespace.
