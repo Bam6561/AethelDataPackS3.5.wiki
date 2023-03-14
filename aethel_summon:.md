@@ -6,6 +6,10 @@ For more details regarding a mob's statistics and equipment, view the documentat
 ## Entities
 
 ### Skeleton
+Lineages
+* Bon
+* Rattle
+
 | Tier | Type |
 |:-----|:-----|
 | T1 | Bonhead |
@@ -15,6 +19,10 @@ For more details regarding a mob's statistics and equipment, view the documentat
 | T5 | Bonking, Rattle Deadshot |
 
 ### Zombie
+Lineages
+* Standard
+* Rot
+
 | Tier | Type |
 |:-----|:-----|
 | T1 | Standard Mule, Rotghoul |
