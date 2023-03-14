@@ -6,7 +6,7 @@ For more details regarding a package's contents, click [here](https://github.com
 ## Modules
 
 ### armor
-| Package | Variants |
+| Package | Types |
 |:--------|:---------|
 | `<material>` | base, prot |
 
