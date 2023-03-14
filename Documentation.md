@@ -20,7 +20,7 @@
 > Set the following properties for all mobs:
 > * IsBaby: 0 (if the mob has a baby variant and should never spawn as a baby)
 > * CanPickUpLoot: 0
-> * Tags:["`group`", "`entity`","`type`"] (`group` examples: human, undead, elemental)
+> * Tags:["`group`", "`lineage`","`type`"] (`group` examples: human, undead, elemental)
 
 > Set the following for all mobs without equipment in their respective slots:
 > * HandItems: [{}]
