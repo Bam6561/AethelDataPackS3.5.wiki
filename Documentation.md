@@ -1,7 +1,10 @@
 <h2> Mob Creation </h2>
 
 1. [Document](https://github.com/Bam6561/AethelDatapack/blob/main/aethelMobs.json) details on the mob.
-> Use the `entity` template in the .json file as a reference. Unused descriptors should be excluded. Note that Hard difficulty affects mobs' base damage attribute by x1.5.
+> * Use the `entity` template in the .json file as a reference. 
+> * Unused descriptors should be excluded. 
+> * Curse of Vanishing does not need to be documented regarding mob equipment.
+> * Note that Hard difficulty affects mobs' base damage attribute by x1.5.
 2. [Generate](https://www.gamergeeks.net/apps/minecraft/mob-generator) a summon command for the mob.
 > Set the following attributes for all mobs:
 > * Follow Range: 32
@@ -18,6 +21,6 @@
 > * ArmorDropChances: []
 
 > Complete the finishing touches:
-> * Give the mob a unique item or block in their hand, off-hand, or helmet slot to differentiate their identity from normal mobs.
-> * Enchant all their equipment with curse of vanishing to prevent extra items from dropping outside of their predefined loot tables.
+> * Give all mobs a unique item or block in their hand, off-hand, or helmet slot to allow players to differentiate them from normal mobs.
+> * Enchant all mobs' equipment with curse of vanishing to prevent extra items from dropping outside of their predefined loot tables.
 3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_summon/functions) the command to the `aethel_summons` namespace.
