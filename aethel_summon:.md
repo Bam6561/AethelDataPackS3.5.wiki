@@ -7,8 +7,10 @@ For more details regarding a mob's statistics and equipment, view the documentat
 
 ### Skeleton
 Lineages
-* Bon (head, dead, kers, guard, king)
-* Rattle (marksman, sharpshooter, sniper, deadshot)
+* Bon 
+> head, dead, kers, guard, king
+* Rattle 
+> marksman, sharpshooter, sniper, deadshot
 
 | Tier | Type |
 |:-----|:-----|
@@ -20,8 +22,10 @@ Lineages
 
 ### Zombie
 Lineages
-* Standard (mule, bearer, captain, major)
-* Rot (ghoul, fiend, haunt, hound, raven)
+* Standard 
+> mule, bearer, captain, major
+* Rot 
+> ghoul, fiend, haunt, hound, raven
 
 | Tier | Type |
 |:-----|:-----|
