@@ -3,7 +3,9 @@
 
 For more details regarding a mob's statistics and equipment, view the documentation [here](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_summon/aethel_summon.json).
 
-### skeleton
+## Entities
+
+### Skeleton
 | Tier | Type |
 |:-----|:-----|
 | T1 | Bonhead |
@@ -12,7 +14,7 @@ For more details regarding a mob's statistics and equipment, view the documentat
 | T4 | Bonguard, Rattle Sniper |
 | T5 | Bonking, Rattle Deadshot |
 
-### zombie 
+### Zombie
 | Tier | Type |
 |:-----|:-----|
 | T1 | Standard Mule, Rotghoul |
