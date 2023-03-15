@@ -1,9 +1,9 @@
 ## Abstract
 `aethel_loadout` contains all relevant data regarding equipment packages used for minigames and events.
 
-**Structure:** `/function aethel_kits:module/package/type`
+**Structure:** `/function aethel_loadout:module/package/type`
 
-For more details regarding a package's contents, see its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_kits/aethel_kits.json).
+For more details regarding a package's contents, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_kits/aethel_kits.json).
 
 ## Modules
 
