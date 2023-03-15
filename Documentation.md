@@ -1,14 +1,14 @@
 ## Kit Creation
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_kits/aethel_kits.json) details on the package.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_loadout/aethel_loadout.json) details on the package.
 > * Use the `module` template in the .json file as a reference.
 > * Curse of Vanishing does not need to be documented.
 2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) a give command for the items in the package.
 > * Enchant all items with Curse of Vanishing to prevent unintended drops upon death.
-3. [Add](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_kits/functions) the command to the `aethel_kits` namespace.
+3. [Add](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_loadout/functions) the command to the `aethel_loadout` namespace.
 
 ## Mob Creation 
 
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_summon/aethel_summon.json) details on the mob.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/aethel_mob.json) details on the mob.
 > * Use the `entity` template in the .json file as a reference. 
 > * Unused descriptors should be excluded. 
 > * Curses do not need to be documented.
@@ -31,4 +31,4 @@
 > Complete the finishing touches:
 > * Give all mobs a unique item or block in their hand, off-hand, or helmet slot to allow players to differentiate them from normal mobs.
 > * Enchant all mob equipment with Curse of Vanishing to prevent drops outside of assigned loot tables.
-3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_summon/functions) the command to the `aethel_summons` namespace.
+3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_mob/functions) the command to the `aethel_mob` namespace.
