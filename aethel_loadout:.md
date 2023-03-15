@@ -3,7 +3,7 @@
 
 **Structure:** `/function aethel_loadout:module/package/type`
 
-For more details regarding a package's contents, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_kits/aethel_kits.json).
+For more details regarding a package's item contents, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_kits/aethel_kits.json).
 
 ## Modules
 
