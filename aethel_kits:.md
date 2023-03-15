@@ -7,15 +7,17 @@ For more details regarding a package's contents, see its [documentation](https:/
 
 ## Modules
 
-### armor
+### Armor
+What the player wears.
 | Package | Types |
 |:--------|:---------|
 | `<material>` | base, prot |
 
-### consumables
+### Gear
+What the player uses.
 
-### kits
+### Loadout
+A package of armor, gear, and potion modules.
 
-### potions
-
-### tools
+### Potion
+What the player consumes.
