@@ -1,15 +1,17 @@
-## Loadout Creation
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_loadout/aethel_loadout.json) details on the package.
+## Event Creation
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json) details on the event.
 > * Use the `event` template in the .json file as a reference.
 > * Curse of Vanishing does not need to be documented.
-2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) a give command for the items in the package.
+2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) give commands for the items in each loadout for the event.
 > * Enchant all items with Curse of Vanishing to prevent unintended drops upon death.
-> * Convert the give command into an item replace command to quickly equip players.
-3. [Add](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_loadout/functions) the command to the `aethel_loadout` namespace.
+> * If necessary, convert the give commands into item replace commands to quickly equip players.
+3. Create functions and [predicates](https://misode.github.io/predicate/) for the event's functionality.
+> * Ensure all functions and predicates are as self-commentating as possible through their file path and name.
+4. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates) to the `aethel_event` namespace.
 
 ## Mob Creation 
 
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/aethel_mob.json) details on the mob.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json) details on the mob.
 > * Use the `entity` template in the .json file as a reference. 
 > * Unused descriptors should be excluded. 
 > * Curses do not need to be documented.
@@ -32,4 +34,4 @@
 > Complete the finishing touches:
 > * Give all mobs a unique item or block in their hand, off-hand, or helmet slot to allow players to differentiate them from normal mobs.
 > * Enchant all mob equipment with Curse of Vanishing to prevent drops outside of assigned loot tables.
-3. [Add](https://github.com/Bam6561/AethelDatapack/tree/main/data/aethel_mob/functions) the command to the `aethel_mob` namespace.
+3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/functions) the command to the `aethel_mob` namespace.
