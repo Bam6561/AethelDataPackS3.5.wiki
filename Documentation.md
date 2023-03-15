@@ -1,9 +1,10 @@
 ## Loadout Creation
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_loadout/aethel_loadout.json) details on the package.
-> * Use the `module` template in the .json file as a reference.
+> * Use the `event` template in the .json file as a reference.
 > * Curse of Vanishing does not need to be documented.
 2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) a give command for the items in the package.
 > * Enchant all items with Curse of Vanishing to prevent unintended drops upon death.
+> * Convert the give command into an item replace command to quickly equip players.
 3. [Add](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_loadout/functions) the command to the `aethel_loadout` namespace.
 
 ## Mob Creation 
