@@ -1,4 +1,4 @@
-## Kit Creation
+## Loadout Creation
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_loadout/aethel_loadout.json) details on the package.
 > * Use the `module` template in the .json file as a reference.
 > * Curse of Vanishing does not need to be documented.
