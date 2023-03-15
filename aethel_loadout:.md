@@ -1,5 +1,5 @@
 ## Abstract
-`aethel_kits` contains all relevant data regarding equipment and item packages used for minigames and events.
+`aethel_loadout` contains all relevant data regarding equipment packages used for minigames and events.
 
 **Structure:** `/function aethel_kits:module/package/type`
 
