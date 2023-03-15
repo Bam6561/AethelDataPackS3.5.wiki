@@ -4,4 +4,4 @@ This wiki contains documentation on Aethel Data Pack's various namespaces' funct
 
 To use any of the functions from the data pack, the invocation format in the chat window is as follows: `/function namespace:file_path/command`
 
-<img src="https://i.ibb.co/3pHzMyj/aethel-Data-Pack-Command.png" alt="aethel-Data-Pack-Command">
+<img src="https://i.ibb.co/bR46nPQ/aethel-Data-Pack-Function-Example.png" alt="aethel-Data-Pack-Function-Example">
