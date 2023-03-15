@@ -3,7 +3,7 @@
 
 **Structure:** `/function aethel_mob:entity/lineage/type/level`
 
-For more details regarding a mob's statistics and equipment, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/aethel_mob.json).
+For more details regarding a mob's statistics and equipment, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json).
 
 ## Entities
 
