@@ -8,6 +8,6 @@ For more details regarding an event's functions, predicates, and loadout, view i
 
 ## Events
 
-### Creeperball
-
-> Creeper Ball is an event where opposing teams must send a no-gravity creeper into their opponent's net to score a point.
+| Name | Type | Description |
+|:-----|:-----|:------------|
+| Creeperball | Minigame | Creeper Ball is an event where opposing teams must send a no-gravity creeper into their opponent's net to score a point. |
