@@ -1,7 +1,7 @@
 ## Abstract 
 `aethel_mob` contains all relevant data regarding spawning and grouping classifications of mobs.
 
-`/function aethel_mob:entity/lineage/type/level`
+**Structure:** `/function aethel_mob:entity/lineage/type/level`
 
 For more details regarding a mob's statistics and equipment, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/aethel_mob.json).
 
