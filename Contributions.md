@@ -1,6 +1,13 @@
+## General
+
+When contributing additional files and folders to the project, please adhere to the following practices:
+> * Files and folders should all be snake-cased (letters in lowercase, using an underscore as a word separator).
+> * Tags and IDs for entities or items should be pascal-cased (first letter of every word capitalized, with no spaces).
+
 ## aethel_event:
 
 ### Event
+
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json) details on the event.
 > * Use the `event` template in the .json file as a reference.
 > * Curse of Vanishing does not need to be documented.
