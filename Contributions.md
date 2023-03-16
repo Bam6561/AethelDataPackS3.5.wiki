@@ -1,5 +1,6 @@
 ## aethel_event:
 
+### Event
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json) details on the event.
 > * Use the `event` template in the .json file as a reference.
 > * Curse of Vanishing does not need to be documented.
