@@ -47,5 +47,6 @@
 ### Mob Group
 
 1. [Generate](https://misode.github.io/tags/entity-type/) a list of entities belonging to the group.
+> * Do not include boss entities (elder guardians, wardens, withers, ender dragons) inside entity groups.
 
 2. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the group to the `aethel_mob` namespace.
