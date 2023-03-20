@@ -49,9 +49,9 @@
 
 3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/functions) the `/summon` command.
 
-### Mob Group
+### Entity Group
 
-1. [Generate](https://misode.github.io/tags/entity-type/) a group of entities.
+1. [Generate](https://misode.github.io/tags/entity-type/) a list of included entities.
 > * Exclude boss entities (elder guardians, wardens, withers, ender dragons) from any groups.
 
 2. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the group.
