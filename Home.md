@@ -12,7 +12,9 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 **Tags** `@<target_selector>[type=#namespace:entity_type]`
 
 <img src="https://i.ibb.co/bR46nPQ/aethel-Data-Pack-Function-Example.png" alt="aethel-Data-Pack-Function-Example">
+
 <img src="https://i.ibb.co/9q6DkK9/aethel-data-pack-predicate-example.jpg" alt="aethel-data-pack-predicate-example">
+
 <img src="https://i.ibb.co/3kxy4sy/aethel-data-pack-entity-type-example.jpg" alt="aethel-data-pack-entity-type-example">
 
 ## Namespaces
