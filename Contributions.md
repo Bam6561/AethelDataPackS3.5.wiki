@@ -51,7 +51,7 @@
 
 ### Mob Group
 
-1. [Generate](https://misode.github.io/tags/entity-type/) a list of the entities included in the group.
+1. [Generate](https://misode.github.io/tags/entity-type/) a group of the entities.
 > * Exclude boss entities (elder guardians, wardens, withers, ender dragons) from any groups.
 
 2. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the group.
