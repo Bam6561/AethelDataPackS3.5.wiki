@@ -4,11 +4,18 @@ Welcome to the Aethel Data Pack wiki!
 
 Aethel Data Pack's namespaces are explained in detail on this wiki, along with guidelines on how to add content in a consistent format.
 
-To use any of the commands from the data pack, provide the command's file path from any namespace.
-
-`/function namespace:file_path/command`
+## Usage
+**Functions** `/function namespace:file_path/command`
 
 <img src="https://i.ibb.co/bR46nPQ/aethel-Data-Pack-Function-Example.png" alt="aethel-Data-Pack-Function-Example">
+
+**Predicates** `@<target_selector>[predicate=namespace:filepath/predicate]`
+
+<img src="https://i.ibb.co/9q6DkK9/aethel-data-pack-predicate-example.jpg" alt="aethel-data-pack-predicate-example">
+
+**Tags** `@<target_selector>[type=#namespace:entity_type]`
+
+<img src="https://i.ibb.co/3kxy4sy/aethel-data-pack-entity-type-example.jpg" alt="aethel-data-pack-entity-type-example">
 
 ## Namespaces
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event)
