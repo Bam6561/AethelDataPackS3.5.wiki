@@ -1,3 +1,5 @@
+## Welcome
+
 Welcome to the Aethel Data Pack wiki!
 
 This wiki contains documentation on Aethel Data Pack's various namespaces' functions and how to create additional functions in a uniform format.
