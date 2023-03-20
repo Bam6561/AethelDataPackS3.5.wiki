@@ -24,7 +24,7 @@
 > * Use folders to classify different function types.
 >   * `buttons` Physical controls
 >   * `game` Gameplay features
->   * `operator` Event-related functions for operators
+>   * `operator` Event-related operator commands
 > * Generic functions should not be in folders and can include:
 >   * `enter`: Entrance procedures
 >   * `event_zone_effects`: Participant effects
