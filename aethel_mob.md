@@ -9,6 +9,11 @@ For more details regarding a mob or entity type, view the [documentation](https:
 
 ## Entities
 
+**Glossary**
+* `Lineage` Promotion tree
+* `Tier` Threat level
+* `Level` Tier division
+
 ### Skeleton
 Lineages
 * Bon 
@@ -38,6 +43,18 @@ Lineages
 | T3 | Standard Captain, Rothaunt |
 | T4 | Standard Major, Rothound |
 | T5 | Rotraven |
+
+## Entity Types
+
+| Entity Type | Entities |
+|:------------|:---------|
+| Arthropods | Bee, Cave Spider, Endermite, Spider, Silverfish |
+| End Hostiles | Enderman, Endermite, Shulker |
+| Hostiles | Blaze, Cave Spider, Creeper, Drowned, enderman, Endermite, Evoker, Ghast, Guardian, Hoglin, Husk, Magma Cube, Phantom, Piglin, Piglin Brute, Pillager, Ravager, Shulker, Silverfish, Skeleton, Slime, Spider, Stray, Vex, Vindicator, Witch, Wither Skeleton, Zoglin, Zombie, Zombie VIllager, Zombified Piglin |
+| Nether Hostiles | Blaze, Ghast, Hoglin, Magma Cube, Piglin, Piglin Brute, Wither Skeleton, Zoglin, Zombified Piglin |
+| Overworld Hostiles | Cave Spider, Creeper, Drowned, Evoker, Guardian, Husk, Phantom, Pillager, Ravager, Silverfish, Skeleton, Slime, Stray, Vex, Vindicator, Witch, Zombie, Zombie Villager |
+| Piglins | Piglin, Piglin Brute, Zombified Piglin |
+| Undead | Drowned, Husk, Phantom, Skeleton, Skeleton Horse, Stray, Wither, Wither Skeleton, Zoglin, Zombie, Zombie Horse, Zombie Villager, Zombified Piglin |
 
 ## Contributing
 
