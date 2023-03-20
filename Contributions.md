@@ -25,7 +25,7 @@
 >   * `buttons` Physical controls
 >   * `game` Gameplay features
 >   * `operator` Event-related operator commands
-> * Generic functions should not be in folders and can include:
+> * Generic functions should be under the main folder and can include:
 >   * `enter` Entrance procedures
 >   * `event_zone_effects` Participant effects
 >   * `play` Component unifying gameplay features
