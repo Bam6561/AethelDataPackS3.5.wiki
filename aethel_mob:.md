@@ -39,7 +39,7 @@ Lineages
 | T4 | Standard Major, Rothound |
 | T5 | Rotraven |
 
-## Contributions
+## Contributing
 
 ### Mob
 
