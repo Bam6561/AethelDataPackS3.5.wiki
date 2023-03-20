@@ -2,12 +2,48 @@
 
 `aethel_event` contains all relevant data regarding event gameplay and loadouts.
 
-**Function Structure:** `/function aethel_event:event/function_group/function`
+**Function Structure:** `aethel_event:event/map/function_category/function`
 
-For more details regarding an event's functions, predicates, and loadout, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json).
+**Predicate Structure:** `aethel_event:event/map/predicate_category/predicate`
+
+For more details regarding an event, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json).
 
 ## Events
 
-| Name | Type | Description |
-|:-----|:-----|:------------|
-| Creeperball | Minigame | Creeper Ball is an event where opposing teams must send a no-gravity creeper into their opponent's net to score a point. |
+| Name | Type | Description | Maps |
+|:-----|:-----|:------------|:-----|
+| Creeperball | Minigame | Opposing teams must send a no-gravity creeper into their opponent's net to score a point. | Stadium |
+| Hide and Seek | Minigame | Hiders hide from Seekers for as long as possible. | Headwater |
+| Parkour | Minigame | Players jump between blocks to achieve the fastest times on the course. | Elements |
+
+## Contributions
+
+### Event
+
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json) the details.
+> * Refer to the `event` template as a guide.
+> * Exclude Curse of Vanishing from documentation.
+
+2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) `/give` commands for loadouts.
+> * Enchant all loadouts with Curse of Vanishing.
+> * If necessary, convert `/give` to `/item replace` commands.
+
+3. Create functions and [predicates](https://misode.github.io/predicate/) for functionality.
+> General:
+> * Make sure all file paths are self-explanatory.
+
+> Functions:
+> * Use folders to classify different function types.
+>   * `buttons` Physical controls
+>   * `game` Gameplay features
+>   * `operator` Event-related operator commands
+> * Generic functions should be under the main folder and can include:
+>   * `enter` Entrance procedures
+>   * `event_zone_effects` Participant effects
+>   * `play` Unified gameplay features
+
+> Inside Functions:
+> * Arrange related commands into groups.
+> * Explain the logic with comments.
+
+4. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates).
