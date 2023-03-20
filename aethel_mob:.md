@@ -75,4 +75,4 @@ Lineages
 2. [Generate](https://misode.github.io/tags/entity-type/) a list of included entities.
 > * Exclude boss entities (elder guardians, wardens, withers, ender dragons).
 
-2. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the list.
+3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the list.
