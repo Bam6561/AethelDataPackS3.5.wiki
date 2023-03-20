@@ -26,9 +26,9 @@
 >   * `game` Gameplay features
 >   * `operator` Event-related operator commands
 > * Generic functions should not be in folders and can include:
->   * `enter`: Entrance procedures
->   * `event_zone_effects`: Participant effects
->   * `play`: Component unifying gameplay features
+>   * `enter` Entrance procedures
+>   * `event_zone_effects` Participant effects
+>   * `play` Component unifying gameplay features
 
 > Inside Functions:
 > * Arrange related commands into groups.
