@@ -6,7 +6,7 @@
 
 **Predicate Structure:** `aethel_event:event/map/predicate_category/predicate`
 
-For more details regarding an event, view its [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json).
+For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json).
 
 ## Events
 
@@ -16,7 +16,7 @@ For more details regarding an event, view its [documentation](https://github.com
 | Hide and Seek | Minigame | Hiders hide from Seekers for as long as possible. | Headwater |
 | Parkour | Minigame | Players jump between blocks to achieve the fastest times on the course. | Elements |
 
-## Contributions
+## Contributing
 
 ### Event
 
