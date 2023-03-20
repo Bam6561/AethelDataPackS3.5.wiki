@@ -1,11 +1,11 @@
 ## Abstract 
-`aethel_mob` contains all relevant data regarding spawning and grouping classifications of mobs.
+`aethel_mob` contains all relevant data regarding mobs' spawning, functionality, and grouping.
 
 **Function Structure:** `aethel_mob:entity/lineage/type/level`
 
 **Entity Type Structure:** `aethel_mob:tags/entity_type/type`
 
-For more details regarding a mob or entity types, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json).
+For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json).
 
 ## Entities
 
