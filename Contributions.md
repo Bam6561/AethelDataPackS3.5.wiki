@@ -28,7 +28,7 @@
 > * Generic functions should be under the main folder and can include:
 >   * `enter` Entrance procedures
 >   * `event_zone_effects` Participant effects
->   * `play` Component unifying gameplay features
+>   * `play` Unified gameplay features
 
 > Inside Functions:
 > * Arrange related commands into groups.
