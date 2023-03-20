@@ -22,13 +22,13 @@
 
 > Functions:
 > * Use folders to classify different function types.
->   * `buttons` Physical controls players can interact with
+>   * `buttons` Physical controls
 >   * `game` Gameplay features
->   * `operator` Functions not in command blocks operators can run
+>   * `operator` Event-related functions for operators
 > * Generic functions should not be in folders and can include:
->   * `enter`: What happens when someone enters the event
->   * `event_zone_effects`: Effects given to all event participants
->   * `play`: Component unifying all gameplay features
+>   * `enter`: Entrance procedures
+>   * `event_zone_effects`: Participant effects
+>   * `play`: Component unifying gameplay features
 
 > Inside Functions:
 > * Arrange related commands into groups.
