@@ -11,8 +11,8 @@ To use any of the commands from the data pack, provide the command's file path f
 <img src="https://i.ibb.co/bR46nPQ/aethel-Data-Pack-Function-Example.png" alt="aethel-Data-Pack-Function-Example">
 
 ## Namespaces
-[aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event)
-[aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob)
+* [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event)
+* [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob)
 
 ## Contributing
 
