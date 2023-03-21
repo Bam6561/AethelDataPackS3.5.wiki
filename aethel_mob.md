@@ -16,18 +16,11 @@
         </ul>
     </details>
     <li><a href="#entity-types"> Entity Types </a></li>
+    <li><a href="#contributing"> Contributing </a></li>
     <details>
       <summary> Details </summary>
         <ul>
           <li><a href="#mob"> Mob </a></li>
-          <li><a href="#entity-types"> Entity Types </a></li>
-        </ul>
-    </details>
-    <li><a href="#contributing"> Contributing </a></li>
-    <details>
-      <summary> Details </summary
-        <ul>
-          <li><a href="#mob-1"> Mob </a></li>
           <li><a href="#entity-types-1"> Entity Types </a></li>
         </ul>
     </details>
@@ -53,6 +46,8 @@ For more details regarding a mob or entity type, view the [documentation](https:
 * `Tier` Threat level
 * `Level` Tier division
 
+<p align="right"><a href="#top"> Back to Top </a></p>
+
 ### Skeleton
 Lineages
 * Bon 
@@ -67,6 +62,8 @@ Lineages
 | T3 | Bonkers, Rattle Sharpshooter |
 | T4 | Bonguard, Rattle Sniper |
 | T5 | Bonking, Rattle Deadshot |
+
+<p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Zombie
 Lineages
