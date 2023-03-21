@@ -44,6 +44,8 @@ Lineages
 | T4 | Standard Major, Rothound |
 | T5 | Rotraven |
 
+<p align="right"><a href="#abstract"> Back to Top </a></p>
+
 ## Entity Types
 
 | Entity Type | Entities |
