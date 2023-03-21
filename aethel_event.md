@@ -1,5 +1,16 @@
 <p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
 
+<a name="top"></a>
+
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li><a href="#abstract"> Abstract </a></li>
+    <li><a href="#events"> Events </a></li>
+    <li><a href="#contributing"> Contributing </a></li>
+  </ol>
+</details>
+
 ## Abstract
 
 `aethel_event` contains all relevant data regarding event gameplay and loadouts.
@@ -10,6 +21,8 @@
 
 For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json).
 
+<p align="right"><a href="#top"> Back to Top </a></p>
+
 ## Events
 
 | Name | Type | Description | Maps |
@@ -18,7 +31,7 @@ For more details regarding an event, view the [documentation](https://github.com
 | Hide and Seek | Minigame | Hiders hide from Seekers for as long as possible. | Headwater |
 | Parkour | Minigame | Players jump between blocks to achieve the fastest times on the course. | Elements |
 
-<p align="right"><a href="#abstract"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
 
 ## Contributing
 
@@ -52,6 +65,6 @@ For more details regarding an event, view the [documentation](https://github.com
 
 4. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates).
 
-<p align="right"><a href="#abstract"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
 
 <p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
