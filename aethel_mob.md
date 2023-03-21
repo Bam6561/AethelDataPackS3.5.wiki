@@ -104,6 +104,7 @@ Lineages
 > * Refer to the `entity` template as a guide.
 > * Exclude unused descriptors.
 > * Exclude Curse of Vanishing from documentation.
+> * Add the new entry to this wiki page.
 
 2. [Generate](https://www.gamergeeks.net/apps/minecraft/mob-generator) the `/summon` command.
 > Attributes and properties for all mobs:
@@ -130,6 +131,7 @@ Lineages
 
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json) the details.
 > * Refer to the `entity_types` template as a guide.
+> * Add the new entry to this wiki page.
 
 2. [Generate](https://misode.github.io/tags/entity-type/) a list of included entities.
 > * Exclude boss entities (elder guardians, wardens, withers, ender dragons).
