@@ -1,3 +1,35 @@
+<a name="top"></a>
+
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
+
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary><b> Table of Contents </b></summary>
+  <ol>
+    <li><a href="#abstract"> Abstract </a></li>
+    <li>
+      <details>
+        <summary><a href="#entities"> Entities </a></summary>
+          <ul>
+            <li><a href="#skeletons"> Skeletons </a></li>
+            <li><a href="#zombies"> Zombies </a></li>
+          </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary><a href="#entity-types"> Entity Types </a></summary>
+      <ul>
+        <li><a href="#mob"> Mob </a></li>
+        <li><a href="#entity-types-1"> Entity Types </a></li>
+    </ul>
+    </details>
+    </li>
+    <li><a href="#contributing"> Contributing </a></li>
+  </ol>
+</details>
+
+<!-- ABSTRACT -->
 ## Abstract 
 `aethel_mob` contains all relevant data regarding mobs' spawning, functionality, and grouping.
 
@@ -7,8 +39,10 @@
 
 For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json).
 
-## Entities
+<p align="right"><a href="#top"> Back to Top </a></p>
 
+<!-- ENTITIES -->
+## Entities
 **Glossary**
 * `Lineage` Promotion tree
 * `Tier` Threat level
@@ -44,10 +78,10 @@ Lineages
 | T4 | Standard Major, Rothound |
 | T5 | Rotraven |
 
-<p align="right"><a href="#abstract"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
 
+<!-- ENTITY TYPES -->
 ## Entity Types
-
 | Entity Type | Entities |
 |:------------|:---------|
 | Arthropods | Bee, Cave Spider, Endermite, Spider, Silverfish |
@@ -58,12 +92,12 @@ Lineages
 | Piglins | Piglin, Piglin Brute, Zombified Piglin |
 | Undead | Drowned, Husk, Phantom, Skeleton, Skeleton Horse, Stray, Wither, Wither Skeleton, Zoglin, Zombie, Zombie Horse, Zombie Villager, Zombified Piglin |
 
-<p align="right"><a href="#abstract"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
 
+<!-- CONTRIBUTING -->
 ## Contributing
 
 ### Mob
-
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json) the details.
 > * Refer to the `entity` template as a guide.
 > * Exclude unused descriptors.
@@ -98,4 +132,4 @@ Lineages
 
 3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the list.
 
-<p align="right"><a href="#abstract"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
