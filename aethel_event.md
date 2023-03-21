@@ -2,6 +2,7 @@
 
 <a name="top"></a>
 
+<!-- TABLE OF CONTENTS -->
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -11,8 +12,8 @@
   </ol>
 </details>
 
+<!-- ABSTRACT -->
 ## Abstract
-
 `aethel_event` contains all relevant data regarding event gameplay and loadouts.
 
 **Function Structure:** `aethel_event:event/map/function_category/function`
@@ -23,8 +24,8 @@ For more details regarding an event, view the [documentation](https://github.com
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
+<!-- EVENTS -->
 ## Events
-
 | Name | Type | Description | Maps |
 |:-----|:-----|:------------|:-----|
 | Creeperball | Minigame | Opposing teams must send a no-gravity creeper into their opponent's net to score a point. | Stadium |
@@ -33,10 +34,10 @@ For more details regarding an event, view the [documentation](https://github.com
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
+<!-- CONTRIBUTING -->
 ## Contributing
 
 ### Event
-
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json) the details.
 > * Refer to the `event` template as a guide.
 > * Exclude Curse of Vanishing from documentation.
