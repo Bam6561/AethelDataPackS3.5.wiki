@@ -3,8 +3,8 @@
 <p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
+<details open>
+  <summary><b> Table of Contents </b></summary>
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
     <li><a href="#events"> Events </a></li>
