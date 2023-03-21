@@ -1,3 +1,22 @@
+<a name="top"></a>
+
+<details open>
+  <summary><b> Table of Contents </b></summary>
+  <ol>
+    <li><a href="#welcome"> Welcome </a></li>
+    <li><a href="#usage"> Usage </a></li>
+    <li><a href="#namespaces"> Namespaces </a></li>
+    <li><a href="#contributions"> Contributions </a></li>
+    <details>
+      <summary> Details </summary>
+        <ul>
+          <li><a href="#general"> General </li>
+          <li><a href="#contributing"> Contributing </li>
+        </ul>
+     </details>
+  </ol>
+</details>
+
 ## Welcome
 
 Welcome to the Aethel Data Pack wiki!
