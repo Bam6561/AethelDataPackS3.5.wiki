@@ -137,3 +137,5 @@ Lineages
 3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the list.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
+
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
