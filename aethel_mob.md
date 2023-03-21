@@ -3,28 +3,26 @@
 <p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
-<details>
+<details open>
   <summary><b> Table of Contents </b></summary>
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
-    <li>
-      <details>
-        <summary><a href="#entities"> Entities </a></summary>
-          <ul>
-            <li><a href="#skeleton"> Skeleton </a></li>
-            <li><a href="#zombie"> Zombie </a></li>
-          </ul>
-      </details>
-    </li>
-    <li>
-      <details>
-        <summary><a href="#entity-types"> Entity Types </a></summary>
-      <ul>
-        <li><a href="#mob"> Mob </a></li>
-        <li><a href="#entity-types-1"> Entity Types </a></li>
-    </ul>
+    <li><a href="#entities"> Entities </a></li>
+    <details>
+      <summary> Details </summary>
+        <ul>
+          <li><a href="#skeleton"> Skeleton </a></li>
+          <li><a href="#zombie"> Zombie </a></li>
+        </ul>
     </details>
-    </li>
+    <li><a href="#entity-types"> Entity Types </a></li>
+    <details>
+      <summary> Details </summary>
+        <ul>
+          <li><a href="#mob"> Mob </a></li>
+          <li><a href="#entity-types-1"> Entity Types </a></li>
+        </ul>
+    </details>
     <li><a href="#contributing"> Contributing </a></li>
   </ol>
 </details>
