@@ -11,8 +11,8 @@
       <details>
         <summary><a href="#entities"> Entities </a></summary>
           <ul>
-            <li><a href="#skeletons"> Skeletons </a></li>
-            <li><a href="#zombies"> Zombies </a></li>
+            <li><a href="#skeleton"> Skeleton </a></li>
+            <li><a href="#zombie"> Zombie </a></li>
           </ul>
       </details>
     </li>
