@@ -20,10 +20,17 @@
       <summary> Details </summary>
         <ul>
           <li><a href="#mob"> Mob </a></li>
-          <li><a href="#entity-types-1"> Entity Types </a></li>
+          <li><a href="#entity-types"> Entity Types </a></li>
         </ul>
     </details>
     <li><a href="#contributing"> Contributing </a></li>
+    <details>
+      <summary> Details </summary
+        <ul>
+          <li><a href="#mob-1"> Mob </a></li>
+          <li><a href="#entity-types-1"> Entity Types </a></li>
+        </ul>
+    </details>
   </ol>
 </details>
 
@@ -119,6 +126,8 @@ Lineages
 > * Enchant all the mob's equipment with Curse of Vanishing.
 
 3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/functions) the `/summon` command.
+
+<p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Entity Types
 
