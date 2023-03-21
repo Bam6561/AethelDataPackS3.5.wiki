@@ -1,6 +1,6 @@
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
-
 <a name="top"></a>
+
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
 <details>
