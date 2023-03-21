@@ -41,7 +41,7 @@ For more details regarding an event, view the [documentation](https://github.com
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json) the details.
 > * Refer to the `event` template as a guide.
 > * Exclude Curse of Vanishing from documentation.
-> * Update the wiki.
+> * Add the new entry to this wiki page.
 
 2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) `/give` commands for loadouts.
 > * Enchant all loadouts with Curse of Vanishing.
