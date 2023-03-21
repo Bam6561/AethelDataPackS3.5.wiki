@@ -48,6 +48,8 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 * Name all files and folders in snake case (lowercase letters with an underscore serving as a word separator).
 * Name all tags and IDs in pascal case (first letter of every word capitalized, with no spaces).
 
+<p align="right"><a href="#top"> Back to Top </a></p>
+
 ### Contributing
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event#contributing)
 * [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob#contributing)
