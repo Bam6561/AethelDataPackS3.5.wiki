@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Go to Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
 
 ## Abstract
 
@@ -54,4 +54,4 @@ For more details regarding an event, view the [documentation](https://github.com
 
 <p align="right"><a href="#abstract"> Back to Top </a></p>
 
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Go to Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
