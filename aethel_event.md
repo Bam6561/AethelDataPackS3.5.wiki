@@ -16,6 +16,8 @@ For more details regarding an event, view the [documentation](https://github.com
 | Hide and Seek | Minigame | Hiders hide from Seekers for as long as possible. | Headwater |
 | Parkour | Minigame | Players jump between blocks to achieve the fastest times on the course. | Elements |
 
+<p align="right"><a href="#abstract"> Back to Top </a></p>
+
 ## Contributing
 
 ### Event
@@ -47,3 +49,5 @@ For more details regarding an event, view the [documentation](https://github.com
 > * Explain the logic with comments.
 
 4. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates).
+
+<p align="right"><a href="#abstract"> Back to Top </a></p>
