@@ -23,6 +23,8 @@ Welcome to the Aethel Data Pack wiki!
 
 Aethel Data Pack's namespaces are explained in detail on this wiki, along with guidelines on how to add content in a consistent format.
 
+<p align="right"><a href="#top"> Back to Top </a></p>
+
 ## Usage
 **Functions** `/function namespace:file_path/command`
 
@@ -30,7 +32,7 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 
 **Tags** `@<target_selector>[type=#namespace:entity_type]`
 
-<p align="right"><a href="#welcome"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
 
 ## Namespaces
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event) 
@@ -38,7 +40,7 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 * [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob) 
 > Mob spawning, functionality, and grouping
 
-<p align="right"><a href="#welcome"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
 
 ## Contributions
 
@@ -50,4 +52,4 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event#contributing)
 * [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob#contributing)
 
-<p align="right"><a href="#welcome"> Back to Top </a></p>
+<p align="right"><a href="#top"> Back to Top </a></p>
