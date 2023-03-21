@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Go to Home </a></p>
+
 ## Abstract
 
 `aethel_event` contains all relevant data regarding event gameplay and loadouts.
@@ -51,3 +53,5 @@ For more details regarding an event, view the [documentation](https://github.com
 4. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates).
 
 <p align="right"><a href="#abstract"> Back to Top </a></p>
+
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Go to Home </a></p>
