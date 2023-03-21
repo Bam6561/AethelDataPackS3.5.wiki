@@ -11,9 +11,15 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 
 **Tags** `@<target_selector>[type=#namespace:entity_type]`
 
+<p align="right"><a href="#welcome"> Back to Top </a></p>
+
 ## Namespaces
-* [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event)
-* [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob)
+* [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event) 
+> Event gameplay and loadouts
+* [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob) 
+> Mob spawning, functionality, and grouping
+
+<p align="right"><a href="#welcome"> Back to Top </a></p>
 
 ## Contributions
 
