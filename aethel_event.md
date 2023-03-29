@@ -29,7 +29,7 @@ For more details regarding an event, view the [documentation](https://github.com
 | Name | Type | Description | Maps |
 |:-----|:-----|:------------|:-----|
 | Creeperball | Minigame | Opposing teams must send a no-gravity creeper into their opponent's net to score a point. | Stadium |
-| Hide and Seek | Minigame | Hiders hide from Seekers for as long as possible. | Headwater |
+| Hide and Seek | Minigame | Hiders hide from Seekers for as long as possible. | Headwater, Wyrmtooth |
 | Parkour | Minigame | Players jump between blocks to achieve the fastest times on the course. | Elements |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
