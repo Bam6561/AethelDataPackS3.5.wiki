@@ -30,7 +30,7 @@ For more details regarding an event, view the [documentation](https://github.com
 |:-----|:-----|:------------|:-----|
 | Creeperball | Minigame | Opposing teams must send a no-gravity creeper into their opponent's net to score a point. | Stadium |
 | Hide and Seek | Minigame | Hiders evade Seekers for as long as possible. | Headwater, Wyrmtooth |
-| Parkour | Minigame | Players jump between blocks to achieve the fastest times on the course. | Elements |
+| Parkour | Minigame | Players jump block to block to achieve the fastest times on the course. | Elements |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
