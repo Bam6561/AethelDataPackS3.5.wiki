@@ -14,7 +14,7 @@
 
 <!-- ABSTRACT -->
 ## Abstract
-`aethel_event` contains all relevant data regarding event gameplay and loadouts. The namespace is intended for usage in Aethel's events world only.
+`aethel_event` contains all relevant data regarding event gameplay and loadouts. The namespace is only used in Aethel's events world.
 
 **Function Structure:** `aethel_event:event/map/function_category/function`
 
