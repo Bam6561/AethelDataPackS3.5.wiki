@@ -14,7 +14,7 @@
 
 <!-- ABSTRACT -->
 ## Abstract
-`aethel_event` contains all relevant data regarding event gameplay and loadouts.
+`aethel_event` contains all relevant data regarding event gameplay and loadouts. The namespace is intended for usage in Aethel's events world only.
 
 **Function Structure:** `aethel_event:event/map/function_category/function`
 
@@ -29,6 +29,7 @@ For more details regarding an event, view the [documentation](https://github.com
 | Name | Type | Description | Maps |
 |:-----|:-----|:------------|:-----|
 | Creeperball | Minigame | Opposing teams must send a no-gravity creeper into their opponent's net to score a point. | Stadium |
+| Deathmatch | Minigame | Players are given kits to fight each other. Last one standing wins. | Nylium Hills |
 | Hide and Seek | Minigame | Hiders evade Seekers for as long as possible. | Headwater, Wyrmtooth |
 | Parkour | Minigame | Players jump block to block to achieve the fastest times on the course. | Elements |
 
