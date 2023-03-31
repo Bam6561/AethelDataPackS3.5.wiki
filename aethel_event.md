@@ -48,7 +48,7 @@ For more details regarding an event, view the [documentation](https://github.com
 > * Enchant all loadouts with Curse of Vanishing.
 > * If necessary, convert `/give` to `/item replace` commands.
 
-3. Create functions and [predicates](https://misode.github.io/predicate/) for functionality.
+3. Create [functions](https://minecraft.fandom.com/wiki/Commands#List_and_summary_of_commands) and [predicates](https://misode.github.io/predicate/) for functionality.
 > General:
 > * Make sure all file paths are self-explanatory.
 
