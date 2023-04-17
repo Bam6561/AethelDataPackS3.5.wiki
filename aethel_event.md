@@ -32,6 +32,7 @@ For more details regarding an event, view the [documentation](https://github.com
 | Creeperball | Minigame | Opposing teams must send a no-gravity creeper into their opponent's net to score a point. | Stadium |
 | Deathmatch | Minigame | Players use kits to fight each other. Last one standing wins. | Nylium Hills |
 | Hide and Seek | Minigame | Hiders evade Seekers for as long as possible. | Headwater, PekoVille, Wyrmtooth |
+| King of The Hill | Minigame | Opposing teams must capture points on the map. | Frostbite |
 | Parkour | Minigame | Players jump block to block to achieve the fastest times on the course. | Elements |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
