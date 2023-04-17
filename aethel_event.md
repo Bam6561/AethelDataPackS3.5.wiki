@@ -32,7 +32,7 @@ For more details regarding an event, view the [documentation](https://github.com
 | Creeperball | Minigame | Kick a creeper into the opposing team’s net to score points. | Stadium |
 | Deathmatch | Minigame | Last one standing wins in the free-for-all. | Nylium Hills |
 | Hide and Seek | Minigame | Evade the Seekers and find the Hiders. | Headwater, PekoVille, Wyrmtooth |
-| King of The Hill | Minigame | Capture points for your team by standing on the beacons. | Frostbite |
+| King of the Hill | Minigame | Capture points for your team by standing on the beacons. | Frostbite |
 | Parkour | Minigame | Achieve the fastest time possible on the course. | Elements |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
