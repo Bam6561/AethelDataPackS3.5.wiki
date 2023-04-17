@@ -28,12 +28,12 @@ For more details regarding an event, view the [documentation](https://github.com
 ## Events
 | Name | Type | Description | Maps |
 |:-----|:-----|:------------|:-----|
-| Capture The Queen | Minigame | Players must deliver their opponent's banner to their team's spawn to score a point. | Vulture Valley |
-| Creeperball | Minigame | Opposing teams must send a no-gravity creeper into their opponent's net to score a point. | Stadium |
-| Deathmatch | Minigame | Players use kits to fight each other. Last one standing wins. | Nylium Hills |
-| Hide and Seek | Minigame | Hiders evade Seekers for as long as possible. | Headwater, PekoVille, Wyrmtooth |
-| King of The Hill | Minigame | Opposing teams must capture points on the map. | Frostbite |
-| Parkour | Minigame | Players jump block to block to achieve the fastest times on the course. | Elements |
+| Capture The Queen | Minigame | Deliver the opposing team’s banner to your team’s banner spawn to score points. | Vulture Valley |
+| Creeperball | Minigame | Kick a creeper into the opposing team’s net to score points. | Stadium |
+| Deathmatch | Minigame | Last one standing wins in the free-for-all. | Nylium Hills |
+| Hide and Seek | Minigame | Evade the Seekers and find the Hiders. | Headwater, PekoVille, Wyrmtooth |
+| King of The Hill | Minigame | Capture points for your team by standing on the beacons. | Frostbite |
+| Parkour | Minigame | Achieve the fastest time possible on the course. | Elements |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
