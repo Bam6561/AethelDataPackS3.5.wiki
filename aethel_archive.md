@@ -67,7 +67,7 @@ For more details regarding an archive, view the [documentation](https://github.c
 > * Add a warp to the build.
 > * Add a warp returning to the season's hub.
 
-5. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.json) the details.
+5. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.yaml) the details.
 > * Refer to the `season` template as a guide.
 > * Add the new entry to this wiki page.
 
