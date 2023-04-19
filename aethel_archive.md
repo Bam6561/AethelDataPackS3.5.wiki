@@ -40,24 +40,25 @@ For more details regarding an archive, view the [documentation](https://github.c
 
 2. Move the build into the events' world.
 > * Measure the boundaries of the build first.
-> * [Learn](https://github.com/Bam6561/AethelResources/blob/main/Documents/Staff/aethel_staff_reference.pdf) how and where to import sets into the events world from the builders' section of the staff reference.
+> * Learn how and where to import sets into the events world from the builders' section of the [Staff Reference](https://github.com/Bam6561/AethelResources/blob/main/Documents/Staff/aethel_staff_reference.pdf).
 
 3. Prepare the build to be archived.
 > 1. Kill these entities:
 > * Hopper Minecarts
 > * Villagers
 
-> 2. Apply these tags to all entities:
+> 2. Apply these tags to all other entities:
 > * No AI
 > * Invulnerable
 
-> 3. Replace these major container blocks in the build:
-> * Chests & Trapped Chests -> Stripped Spruce Log
+> 3. Replace these blocks in the build:
+> * Chests & Trapped Chest -> Stripped Spruce Log
 > * Barrel -> Stripped Spruce Wood
 > * <Color> Shulker Box -> <Color> Stained Glass
 > * Ender Chest -> Stripped Warped Hyphae
 > * Dispenser -> Light Gray Concrete
 > * Hopper -> Acacia Wood
+> * <Color> Bed -> White Wool & <Color> Wool
 
 > 4. Replace all nether portal interiors with purple stained glass.
 
