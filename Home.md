@@ -35,6 +35,8 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ## Namespaces
+* [aethel_archive](https://github.com/Bam6561/AethelDataPack/wiki/aethel_archive)
+> Previous seasons' builds
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event) 
 > Event gameplay and loadouts
 * [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob) 
@@ -51,6 +53,7 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Contributing
+* [aethel_archive](https://github.com/Bam6561/AethelDataPack/wiki/aethel_archive#contributing)
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event#contributing)
 * [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob#contributing)
 
