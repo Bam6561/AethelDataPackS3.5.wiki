@@ -40,7 +40,7 @@ For more details regarding an archive, view the [documentation](https://github.c
 
 2. Move the build into the events' world.
 > * Measure the boundaries of the build first.
-> * [Learn](https://github.com/Bam6561/AethelResources/blob/main/Documents/Staff/aethel_staff_reference.pdf) how and where to import sets into the events world in the builders' section of the staff reference.
+> * [Learn](https://github.com/Bam6561/AethelResources/blob/main/Documents/Staff/aethel_staff_reference.pdf) how and where to import sets into the events world from the builders' section of the staff reference.
 
 3. Prepare the build to be archived.
 > 1. Kill these entities:
