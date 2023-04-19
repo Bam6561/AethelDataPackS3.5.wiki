@@ -40,7 +40,7 @@ For more details regarding an archive, view the [documentation](https://github.c
 
 2. Move the build into the events' world.
 > * Measure the boundaries of the build first.
-> * See the builder's section of how to importing sets into the events world in the [staff documents] as well as where.
+> * [Learn](https://github.com/Bam6561/AethelResources/blob/main/Documents/Staff/aethel_staff_reference.pdf) how and where to import sets into the events world in the builders' section of the staff reference.
 
 3. Prepare the build to be archived.
 > 1. Kill these entities:
@@ -51,7 +51,7 @@ For more details regarding an archive, view the [documentation](https://github.c
 > * No AI
 > * Invulnerable
 
-> 3. Replace all major container blocks in the build.
+> 3. Replace these major container blocks in the build:
 > * Chests & Trapped Chests -> Stripped Spruce Log
 > * Barrel -> Stripped Spruce Wood
 > * <Color> Shulker Box -> <Color> Stained Glass
