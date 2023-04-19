@@ -20,7 +20,7 @@
 
 **Predicate Structure:** `aethel_event:event/map/predicate_category/predicate`
 
-For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json).
+For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -41,7 +41,7 @@ For more details regarding an event, view the [documentation](https://github.com
 ## Contributing
 
 ### Event
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json) the details.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.yaml) the details.
 > * Refer to the `event` template as a guide.
 > * Exclude Curse of Vanishing from documentation.
 > * Add the new entry to this wiki page.
