@@ -18,7 +18,7 @@
 
 **Function Structure:** `aethel_archive:season/build`
 
-For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.json).
+For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
