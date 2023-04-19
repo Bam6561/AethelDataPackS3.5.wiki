@@ -35,7 +35,7 @@
 
 **Entity Type Structure:** `aethel_mob:tags/entity_type/type`
 
-For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json).
+For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -100,7 +100,7 @@ Lineages
 ## Contributing
 
 ### Mob
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json) the details.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.yaml) the details.
 > * Refer to the `entity` template as a guide.
 > * Exclude unused descriptors.
 > * Exclude Curse of Vanishing from documentation.
