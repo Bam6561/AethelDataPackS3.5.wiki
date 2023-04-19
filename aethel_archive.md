@@ -52,15 +52,14 @@ For more details regarding an archive, view the [documentation](https://github.c
 > * Invulnerable
 
 > 3. Replace these blocks in the build:
-> * Chests & Trapped Chest -> Stripped Spruce Log
-> * Barrel -> Stripped Spruce Wood
-> * <Color> Shulker Box -> <Color> Stained Glass
-> * Ender Chest -> Stripped Warped Hyphae
-> * Dispenser -> Light Gray Concrete
-> * Hopper -> Acacia Wood
-> * <Color> Bed -> White Wool & <Color> Wool
-
-> 4. Replace all nether portal interiors with purple stained glass.
+> * Chests & trapped chest -> Stripped spruce log
+> * Barrel -> Stripped spruce wood
+> * 'Color' shulker box -> 'Color' stained glass
+> * Ender chest -> Stripped warped hyphae
+> * Dispenser -> Light gray Concrete
+> * Hopper -> Acacia wood
+> * 'Color' bed -> White wool & 'color' wool
+> * Nether portal blocks -> Purple stained glass
 
 > 5. Add a border around the build.
 
