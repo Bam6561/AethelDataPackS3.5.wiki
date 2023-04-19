@@ -7,7 +7,6 @@
   <summary><b> Table of Contents </b></summary>
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
-    <li><a href="#archived-builds"> Archived Builds </a></li>
     <li><a href="#events"> Events </a></li>
     <li><a href="#contributing"> Contributing </a></li>
   </ol>
@@ -22,16 +21,6 @@
 **Predicate Structure:** `aethel_event:event/map/predicate_category/predicate`
 
 For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.json).
-
-<p align="right"><a href="#top"> Back to Top </a></p>
-
-<!-- ARCHIVED BUILDS -->
-## Archived Builds
-| Season | Builds |
-|:-------|:-------|
-| 1 | Augurey's Island, Skull Mountain, Spartan's Pantheon |
-| 2 | Catboy Island, Super's Island |
-| 3 | Augurey's Island II, Necron & Sadan, Queen's Mushroom Island |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
