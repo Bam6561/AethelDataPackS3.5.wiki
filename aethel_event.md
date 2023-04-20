@@ -7,20 +7,11 @@
   <summary><b> Table of Contents </b></summary>
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
-    <details>
-      <summary> Details </summary>
-        <ul>
-          <li><a href="#minigame"> Minigame </a></li>
-        </ul>
-    </details>
+    - <a href="#minigame"> Minigame </a>
     <li><a href="#events"> Events </a></li>
-    <details>
-      <summary> Details </summary>
-        <ul>
-          <li><a href="#minigames"> Minigames </a></li>
-        </ul>
-    </details>
+    - <a href="#minigames"> Minigames </a>
     <li><a href="#contributing"> Contributing </a></li>
+    - <a href="#minigame-2"> Minigame </a>
   </ol>
 </details>
 
