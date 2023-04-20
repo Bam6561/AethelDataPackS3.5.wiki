@@ -42,7 +42,7 @@ For more details regarding an archive, view the [documentation](https://github.c
 <!-- CONTRIBUTING -->
 ## Contributing
 
-### Archived Build
+### Build
 1. Upload and [import](https://github.com/Multiverse/Multiverse-Core/wiki/Basics) the world.
 
 2. Move the build into the events' world.
