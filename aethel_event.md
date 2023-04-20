@@ -7,7 +7,19 @@
   <summary><b> Table of Contents </b></summary>
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
+    <details>
+      <summary> Details </summary>
+        <ul>
+          <li><a href="#minigame"> Minigame </a></li>
+        </ul>
+    </details>
     <li><a href="#events"> Events </a></li>
+    <details>
+      <summary> Details </summary>
+        <ul>
+          <li><a href="#minigames"> Minigames </a></li>
+        </ul>
+    </details>
     <li><a href="#contributing"> Contributing </a></li>
   </ol>
 </details>
@@ -16,9 +28,11 @@
 ## Abstract
 `aethel_event` contains all relevant data regarding event gameplay and loadouts. The namespace is only used in Aethel's events world.
 
-**Function Structure:** `aethel_event:event/map/function_category/function`
+### Minigame 
 
-**Predicate Structure:** `aethel_event:event/map/predicate_category/predicate`
+* Function Structure: `aethel_event:minigame/type/map/function_category/function`
+
+* Predicate Structure: `aethel_event:minigame/type/map/predicate_category/predicate`
 
 For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.yaml).
 
@@ -26,24 +40,26 @@ For more details regarding an event, view the [documentation](https://github.com
 
 <!-- EVENTS -->
 ## Events
-| Name | Type | Description | Maps |
-|:-----|:-----|:------------|:-----|
-| Capture The Queen | Minigame | Deliver the opposing team’s banner to your team’s banner spawn to score points. | Vulture Valley |
-| Creeperball | Minigame | Kick the creeper into the opposing team’s net to score points. | Stadium |
-| Deathmatch | Minigame | Last one standing in the arena wins. | Nylium Hills |
-| Hide and Seek | Minigame | Evade the Seekers. Find the Hiders. | Headwater, PekoVille, Wyrmtooth |
-| King of the Hill | Minigame | Control beacons as a team to score points. | Frostbite |
-| Parkour | Minigame | Achieve the fastest time possible on the course. | Elements |
+
+### Minigames
+| Type | Description | Maps |
+|:-----|:------------|:-----|
+| Capture The Queen | Deliver the opposing team’s banner to your team’s banner spawn to score points. | Vulture Valley |
+| Creeperball | Kick the creeper into the opposing team’s net to score points. | Stadium |
+| Deathmatch | Last one standing in the arena wins. | Nylium Hills |
+| Hide and Seek | Evade the Seekers. Find the Hiders. | Headwater, PekoVille, Wyrmtooth |
+| King of the Hill | Control beacons as a team to score points. | Frostbite |
+| Parkour | Achieve the fastest time possible on the course. | Elements |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 <!-- CONTRIBUTING -->
 ## Contributing
 
-### Event
+### Minigame
 1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.yaml) the details.
-> * Refer to the `event` template as a guide.
-> * Exclude Curse of Vanishing from documentation.
+> * Refer to the `minigame` template as a guide.
+> * Exclude Curse of Vanishing and Curse of Binding from documentation.
 > * Add the new entry to this wiki page.
 
 2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) `/give` commands for loadouts.
