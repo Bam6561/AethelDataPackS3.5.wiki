@@ -8,7 +8,7 @@
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
     - <a href="#mob"> Mob </a><br>
-    - <a href="#entity-types"> Entity Types </a>
+    - <a href="#entity-type"> Entity Type </a>
     <li><a href="#entities"> Entities </a></li>
     - <a href="#skeleton"> Skeleton </a><br>
     - <a href="#zombie"> Zombie </a>
