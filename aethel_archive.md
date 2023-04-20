@@ -7,8 +7,11 @@
   <summary><b> Table of Contents </b></summary>
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
-    <li><a href="#archived-builds"> Archived Builds </a></li>
+    - <a href="#build"> Build </a>
+    <li><a href="#archived"> Archived </a></li>
+    - <a href="#builds"> Builds </a>
     <li><a href="#contributing"> Contributing </a></li>
+    - <a href="#build-1"> Build </a>
   </ol>
 </details>
 
@@ -16,15 +19,19 @@
 ## Abstract
 `aethel_archive` contains all relevant data regarding previous seasons' builds. The namespace is only used in Aethel's events world.
 
+### Build
+
 **Function Structure:** `aethel_archive:season/build`
 
 For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-<!-- ARCHIVED BUILDS -->
-## Archived Builds
-| Season | Builds |
+<!-- ARCHIVED -->
+## Archived
+
+### Builds
+| Season | Name |
 |:-------|:-------|
 | 1 | Augurey's Island, Skull Mountain, Spartan's Pantheon |
 | 2 | Catboy Island, Super's Island |
