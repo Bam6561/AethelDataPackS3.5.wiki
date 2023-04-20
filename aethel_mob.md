@@ -24,7 +24,7 @@
 ## Abstract 
 `aethel_mob` contains all relevant data regarding mobs' spawning, functionality, and grouping.
 
-### Mobs
+### Mob
 * Function Structure: `aethel_mob:entity/lineage/type/level`
 
 ### Entity Type
