@@ -21,7 +21,7 @@
 
 ### Build
 
-**Function Structure:** `aethel_archive:season/build`
+* Function Structure: `aethel_archive:season/build`
 
 For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.yaml).
 
