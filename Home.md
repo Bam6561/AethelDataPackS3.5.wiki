@@ -7,13 +7,8 @@
     <li><a href="#usage"> Usage </a></li>
     <li><a href="#namespaces"> Namespaces </a></li>
     <li><a href="#contributions"> Contributions </a></li>
-    <details>
-      <summary> Details </summary>
-        <ul>
-          <li><a href="#general"> General </li>
-          <li><a href="#contributing"> Contributing </li>
-        </ul>
-     </details>
+    - <a href="#general"> General </a><br>
+    - <a href="#contributing"> Contributing </a>
   </ol>
 </details>
 
