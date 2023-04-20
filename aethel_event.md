@@ -11,7 +11,7 @@
     <li><a href="#events"> Events </a></li>
     - <a href="#minigames"> Minigames </a>
     <li><a href="#contributing"> Contributing </a></li>
-    - <a href="#minigame-2"> Minigame </a>
+    - <a href="#minigame-1"> Minigame </a>
   </ol>
 </details>
 
