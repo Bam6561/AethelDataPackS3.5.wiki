@@ -7,22 +7,15 @@
   <summary><b> Table of Contents </b></summary>
   <ol>
     <li><a href="#abstract"> Abstract </a></li>
+    - <a href="#mob"> Mob </a><br>
+    - <a href="#entity-types"> Entity Types </a>
     <li><a href="#entities"> Entities </a></li>
-    <details>
-      <summary> Details </summary>
-        <ul>
-          <li><a href="#skeleton"> Skeleton </a></li>
-          <li><a href="#zombie"> Zombie </a></li>
-        </ul>
-    </details>
+    - <a href="#skeleton"> Skeleton </a><br>
+    - <a href="#zombie"> Zombie </a>
     <li><a href="#entity-types"> Entity Types </a></li>
     <li><a href="#contributing"> Contributing </a></li>
-    <details>
-      <summary> Details </summary>
-        <ul>
-          <li><a href="#mob"> Mob </a></li>
-          <li><a href="#entity-types-1"> Entity Types </a></li>
-        </ul>
+    - <a href="#mob-1"> Mob </a><br>
+    - <a href="#entity-type-1"> Entity Type </a>
     </details>
   </ol>
 </details>
@@ -31,9 +24,11 @@
 ## Abstract 
 `aethel_mob` contains all relevant data regarding mobs' spawning, functionality, and grouping.
 
-**Function Structure:** `aethel_mob:entity/lineage/type/level`
+### Mobs
+* Function Structure: `aethel_mob:entity/lineage/type/level`
 
-**Entity Type Structure:** `aethel_mob:tags/entity_type/type`
+### Entity Type
+* Predicate Structure:** `aethel_mob:tags/entity_type/type`
 
 For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.yaml).
 
@@ -84,7 +79,7 @@ Lineages
 
 <!-- ENTITY TYPES -->
 ## Entity Types
-| Entity Type | Entities |
+| Type | Entities |
 |:------------|:---------|
 | Arthropods | Bee, Cave Spider, Endermite, Spider, Silverfish |
 | End Hostiles | Enderman, Endermite, Shulker |
@@ -127,9 +122,9 @@ Lineages
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-### Entity Types
+### Entity Type
 
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.json) the details.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.yaml) the details.
 > * Refer to the `entity_types` template as a guide.
 > * Add the new entry to this wiki page.
 
