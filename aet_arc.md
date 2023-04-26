@@ -39,7 +39,7 @@ Halcyon & Rebirth
 | aug_isl | Augurey's Island |
 | sku_mou | Skull Mountain |
 | spa_pan | Spartan's Pantheon |
-| tit_ord | Titan's Order
+| tit_ord | The Titan's Order
 
 ### Season 2
 Solace & Vellichor
