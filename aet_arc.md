@@ -33,7 +33,7 @@ For more details regarding an archive, view the [documentation](https://github.c
 ## Archived
 
 ### Season 1
-Halcyon, Rebirth
+Halcyon & Rebirth
 | ID | Build |
 |:---|:------|
 | aug_isl | Augurey's Island |
@@ -42,14 +42,14 @@ Halcyon, Rebirth
 | tit_ord | Titan's Order
 
 ### Season 2
-Solace, Vellichor
+Solace & Vellichor
 | ID | Build |
 |:---|:------|
 | cat_isl | Catboy's Island |
 | sup_isl | Super's Island |
 
 ### Season 3
-Kalopsia, Sanctuary
+Kalopsia, Sanctuary, & Mellifluous
 | ID | Build |
 |:---|:------|
 | aug_isl_2 | Augurey's Island II|
