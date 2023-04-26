@@ -9,7 +9,9 @@
     <li><a href="#abstract"> Abstract </a></li>
     - <a href="#build"> Build </a>
     <li><a href="#archived"> Archived </a></li>
-    - <a href="#builds"> Builds </a>
+    - <a href="#season-1"> Season 1 </a><br>
+    - <a href="#season-2"> Season 2 </a><br>
+    - <a href="#season-3"> Season 3 </a>
     <li><a href="#contributing"> Contributing </a></li>
     - <a href="#build-1"> Build </a>
   </ol>
