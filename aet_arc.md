@@ -17,25 +17,42 @@
 
 <!-- ABSTRACT -->
 ## Abstract
-`aethel_archive` contains all relevant data regarding previous seasons' builds. The namespace is only used in Aethel's events world.
+`aet_arc` contains all relevant data regarding previous seasons' builds. The namespace is only used in Aethel's events world.
 
 ### Build
 
-* Function Structure: `aethel_archive:season/build`
+* Function Structure: `aet_arc:season/build`
 
-For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.yaml).
+For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_arc/documentation.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 <!-- ARCHIVED -->
 ## Archived
 
-### Builds
-| Season | Name |
-|:-------|:-------|
-| 1 | Augurey's Island, Skull Mountain, Spartan's Pantheon |
-| 2 | Catboy Island, Super's Island |
-| 3 | Augurey's Island II, Necron & Sadan, Queen's Mushroom Island |
+### Season 1
+Halcyon, Rebirth
+| ID | Build |
+|:---|:------|
+| aug_isl | Augurey's Island |
+| sku_mou | Skull Mountain |
+| spa_pan | Spartan's Pantheon |
+| tit_ord | Titan's Order
+
+### Season 2
+Solace, Vellichor
+| ID | Build |
+|:---|:------|
+| cat_isl | Catboy's Island |
+| sup_isl | Super's Island |
+
+### Season 3
+Kalopsia, Sanctuary
+| ID | Build |
+|:---|:------|
+| aug_isl_2 | Augurey's Island II|
+| nec_sad | Necron and Sadan |
+| que_mus_isl | Queen's Mushroom Island|
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -74,7 +91,7 @@ For more details regarding an archive, view the [documentation](https://github.c
 > * Add a warp to the build.
 > * Add a warp returning to the season's hub.
 
-5. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_archive/documentation.yaml) the details.
+5. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_arc/documentation.yaml) the details.
 > * Refer to the `season` template as a guide.
 > * Add the new entry to this wiki page.
 
