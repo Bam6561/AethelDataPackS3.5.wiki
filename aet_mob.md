@@ -25,10 +25,10 @@
 `aet_mob` contains all relevant data regarding mobs' spawning, functionality, and grouping.
 
 ### Mob
-* Function Structure: `aet_mob:entity/lineage/type/level`
+* Function Structure: `aet_mob:entity/lineage/tier-level`
 
 ### Entity Type
-* Predicate Structure:** `aet_mob:tags/entity_type/type`
+* Predicate Structure: `aet_mob:tags/entity_type/type`
 
 For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_mob/documentation.yaml).
 
