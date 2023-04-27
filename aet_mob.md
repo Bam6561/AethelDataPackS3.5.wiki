@@ -44,36 +44,41 @@ For more details regarding a mob or entity type, view the [documentation](https:
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Skeleton
-Lineages
-* Bon 
-> head, dead, kers, guard, king
-* Rattle 
-> marksman, sharpshooter, sniper, deadshot
+#### Bon
+| Tier | Name |
+|:-----|------|
+| 1 | Head |
+| 2 | Dead |
+| 3 | Kers |
+| 4 | Guard |
+| 5 | King |
 
-| Tier | Type |
-|:-----|:-----|
-| T1 | Bonhead |
-| T2 | Bondead, Rattle Marksman |
-| T3 | Bonkers, Rattle Sharpshooter |
-| T4 | Bonguard, Rattle Sniper |
-| T5 | Bonking, Rattle Deadshot |
+#### Rattle
+| Tier | Name |
+|:-----|------|
+| 2 | Marksman |
+| 3 | Sharpshooter |
+| 4 | Sniper |
+| 5 | Deadshot |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Zombie
-Lineages
-* Standard 
-> mule, bearer, captain, major
-* Rot 
-> ghoul, fiend, haunt, hound, raven
+#### Standard
+| Tier | Name |
+|:-----|------|
+| 1 | Mule |
+| 2 | Bearer |
+| 3 | Captain |
+| 4 | Major |
 
-| Tier | Type |
-|:-----|:-----|
-| T1 | Standard Mule, Rotghoul |
-| T2 | Standard Bearer, Rotfiend |
-| T3 | Standard Captain, Rothaunt |
-| T4 | Standard Major, Rothound |
-| T5 | Rotraven |
+| Tier | Name |
+|:-----|------|
+| 1 | Ghoul |
+| 2 | Fiend |
+| 3 | Haunt |
+| 4 | Hound |
+| 5 | Raven |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
