@@ -41,12 +41,16 @@ Halcyon & Rebirth
 | spa_pan | Spartan's Pantheon |
 | tit_ord | The Titan's Order
 
+<p align="right"><a href="#top"> Back to Top </a></p>
+
 ### Season 2
 Solace & Vellichor
 | ID | Build |
 |:---|:------|
 | cat_isl | Catboy's Island |
 | sup_isl | Super's Island |
+
+<p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Season 3
 Kalopsia, Sanctuary, & Mellifluous
