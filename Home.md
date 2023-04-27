@@ -50,6 +50,6 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 ### Contributing
 * [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc#contributing)
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event#contributing)
-* [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob#contributing)
+* [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob#contributing)
 
 <p align="right"><a href="#top"> Back to Top </a></p>
