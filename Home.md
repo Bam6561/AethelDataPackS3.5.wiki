@@ -34,7 +34,7 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 > Previous seasons' builds
 * [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event) 
 > Event gameplay and loadouts
-* [aethel_mob](https://github.com/Bam6561/AethelDataPack/wiki/aethel_mob) 
+* [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob) 
 > Mob spawning, functionality, and grouping
 
 <p align="right"><a href="#top"> Back to Top </a></p>
@@ -43,7 +43,7 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 
 ### General
 * Name all files and folders in snake case (lowercase letters with an underscore serving as a word separator).
-* Name all tags and IDs in pascal case (first letter of every word capitalized, with no spaces).
+* Name all tags and IDs that describe entities and items in pascal case (first letter of every word capitalized, with no spaces).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
