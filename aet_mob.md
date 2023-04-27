@@ -22,15 +22,15 @@
 
 <!-- ABSTRACT -->
 ## Abstract 
-`aethel_mob` contains all relevant data regarding mobs' spawning, functionality, and grouping.
+`aet_mob` contains all relevant data regarding mobs' spawning, functionality, and grouping.
 
 ### Mob
-* Function Structure: `aethel_mob:entity/lineage/type/level`
+* Function Structure: `aet_mob:entity/lineage/type/level`
 
 ### Entity Type
-* Predicate Structure:** `aethel_mob:tags/entity_type/type`
+* Predicate Structure:** `aet_mob:tags/entity_type/type`
 
-For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.yaml).
+For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_mob/documentation.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -95,7 +95,7 @@ Lineages
 ## Contributing
 
 ### Mob
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.yaml) the details.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_mob/documentation.yaml) the details.
 > * Refer to the `entity` template as a guide.
 > * Exclude unused descriptors.
 > * Exclude Curse of Vanishing from documentation.
@@ -118,20 +118,20 @@ Lineages
 > * Give the mob a unique item or block in their hand, off-hand, or helmet slot.
 > * Enchant all the mob's equipment with Curse of Vanishing.
 
-3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/functions) the `/summon` command.
+3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_mob/functions) the `/summon` command.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Entity Type
 
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_mob/documentation.yaml) the details.
+1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_mob/documentation.yaml) the details.
 > * Refer to the `entity_types` template as a guide.
 > * Add the new entry to this wiki page.
 
 2. [Generate](https://misode.github.io/tags/entity-type/) a list of included entities.
 > * Exclude boss entities (elder guardians, wardens, withers, ender dragons).
 
-3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_mob/tags/entity_types) the list.
+3. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_mob/tags/entity_types) the list.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
