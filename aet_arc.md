@@ -23,7 +23,7 @@
 
 ### Build
 
-* Function Structure: `aet_arc:season/build`
+* Function Structure: `aet_arc:season/id`
 
 For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_arc/documentation.yaml).
 
