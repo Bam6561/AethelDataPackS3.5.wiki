@@ -48,16 +48,11 @@ For more details regarding an event, view the [documentation](https://github.com
 ## Contributing
 
 ### Minigame
-1. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.yaml) the details.
-> * Refer to the `minigame` template as a guide.
-> * Exclude Curse of Vanishing and Curse of Binding from documentation.
-> * Add the new entry to this wiki page.
-
-2. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) `/give` commands for loadouts.
+1. [Generate](https://www.gamergeeks.net/apps/minecraft/give-command-generator) `/give` commands for loadouts.
 > * Enchant all loadouts with Curse of Vanishing.
 > * If necessary, convert `/give` to `/item replace` commands.
 
-3. Create [functions](https://minecraft.fandom.com/wiki/Commands#List_and_summary_of_commands) and [predicates](https://misode.github.io/predicate/) for functionality.
+2. Create [functions](https://minecraft.fandom.com/wiki/Commands#List_and_summary_of_commands) and [predicates](https://misode.github.io/predicate/) for functionality.
 > General:
 > * Make sure all file paths are self-explanatory.
 
@@ -75,7 +70,12 @@ For more details regarding an event, view the [documentation](https://github.com
 > * Arrange related commands into groups.
 > * Explain the logic with comments.
 
-4. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates).
+3. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates).
+
+4. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.yaml) the details.
+> * Refer to the `minigame` template as a guide.
+> * Exclude Curse of Vanishing and Curse of Binding from documentation.
+> * Add the new entry to this wiki page.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
