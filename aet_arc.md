@@ -68,7 +68,7 @@ Kalopsia, Sanctuary, & Mellifluous
 ### Build
 1. Upload and [import](https://github.com/Multiverse/Multiverse-Core/wiki/Basics) the world.
 
-2. Move the build into the events' world.
+2. Move the build into the events world.
 > * Measure the boundaries of the build first.
 > * Learn how and where to import sets into the events world from the builders' section of the [Staff Reference](https://github.com/Bam6561/AethelResources/blob/main/Documents/Staff/aethel_staff_reference.pdf).
 
