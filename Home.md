@@ -55,7 +55,7 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 
 ### Contributing
 * [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc#contributing)
-* [aet_gen](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc#contributing)
+* [aet_gen](https://github.com/Bam6561/AethelDataPack/wiki/aet_gen#contributing)
 * [aet_min](https://github.com/Bam6561/AethelDataPack/wiki/aet_min#contributing)
 * [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob#contributing)
 
