@@ -86,16 +86,18 @@ Kalopsia, Sanctuary, & Mellifluous
 > * Barrel -> Stripped spruce wood
 > * Blast Furnace -> Smooth Stone
 > * Brewing Stand -> End Rod
-> * Chests & trapped chest -> Stripped spruce log
+> * Chest -> Stripped spruce log
 > * 'Color' bed -> White wool & 'color' wool
 > * 'Color' shulker box -> 'Color' stained glass
-> * Dispenser -> Light gray Concrete
+> * Dispenser -> Light gray concrete
+> * Dropper -> Light gray concrete
 > * Ender chest -> Stripped warped hyphae
 > * Farmland -> Dirt Path
 > * Furnace -> Cobblestone
 > * Hopper -> Acacia wood
 > * Nether portal blocks -> Purple stained glass
 > * Smoker -> Mangrove Wood
+> * Trapped chest -> Stripped spruce wood
 
 > 5. Add a border around the build.
 
