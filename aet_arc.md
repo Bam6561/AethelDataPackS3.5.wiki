@@ -82,14 +82,20 @@ Kalopsia, Sanctuary, & Mellifluous
 > * Invulnerable
 
 > 3. Replace these blocks in the build:
-> * Chests & trapped chest -> Stripped spruce log
+> * Anvil -> Polished Andesite
 > * Barrel -> Stripped spruce wood
-> * 'Color' shulker box -> 'Color' stained glass
-> * Ender chest -> Stripped warped hyphae
-> * Dispenser -> Light gray Concrete
-> * Hopper -> Acacia wood
+> * Blast Furnace -> Smooth Stone
+> * Brewing Stand -> End Rod
+> * Chests & trapped chest -> Stripped spruce log
 > * 'Color' bed -> White wool & 'color' wool
+> * 'Color' shulker box -> 'Color' stained glass
+> * Dispenser -> Light gray Concrete
+> * Ender chest -> Stripped warped hyphae
+> * Farmland -> Dirt Path
+> * Furnace -> Cobblestone
+> * Hopper -> Acacia wood
 > * Nether portal blocks -> Purple stained glass
+> * Smoker -> Mangrove Wood
 
 > 5. Add a border around the build.
 
