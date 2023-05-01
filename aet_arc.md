@@ -98,7 +98,7 @@ Kalopsia, Sanctuary, & Mellifluous
 > * Add a warp returning to the season's hub.
 
 5. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_arc/documentation.yaml) the details.
-> * Refer to the `season` template as a guide.
+> * Refer to the template as a guide.
 > * Add the new entry to this wiki page.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
