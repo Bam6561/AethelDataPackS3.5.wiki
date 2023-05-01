@@ -52,7 +52,7 @@ For more details regarding a command, view the [documentation](https://github.co
 1. Create the function.
 
 2. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_gen/documentation.yaml) the details.
-> * Refer to the `type` template as a guide.
+> * Refer to the template as a guide.
 > * Add the new entry to this wiki page.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
