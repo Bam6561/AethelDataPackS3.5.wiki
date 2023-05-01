@@ -66,6 +66,7 @@ For more details regarding an event, view the [documentation](https://github.com
 > * Explain the logic with comments.
 
 > Scoreboards:
+> * Unless the game requires multiple scores tied to individual players, then use a single scoreboard for all its maps.
 > * Use a map’s name to create ids for each scoreboard value related to it (the first letter of each of its syllables).
 
 3. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/predicates).
