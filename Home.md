@@ -32,6 +32,8 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 ## Namespaces
 * [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc)
 > Previous seasons' builds
+* [aet_gen](https://github.com/Bam6561/AethelDataPack/wiki/aet_gen)
+> General commands
 * [aet_min](https://github.com/Bam6561/AethelDataPack/wiki/aet_min) 
 > Minigame gameplay
 * [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob) 
@@ -53,6 +55,7 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 
 ### Contributing
 * [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc#contributing)
+* [aet_gen](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc#contributing)
 * [aet_min](https://github.com/Bam6561/AethelDataPack/wiki/aet_min#contributing)
 * [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob#contributing)
 
