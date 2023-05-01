@@ -32,8 +32,8 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 ## Namespaces
 * [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc)
 > Previous seasons' builds
-* [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event) 
-> Event gameplay and loadouts
+* [aet_min](https://github.com/Bam6561/AethelDataPack/wiki/aet_min) 
+> Minigame gameplay
 * [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob) 
 > Mob spawning, functionality, and grouping
 
@@ -44,12 +44,16 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 ### General
 * Name all files and folders in snake case (lowercase letters with an underscore serving as a word separator).
 * Name all tags and IDs that describe entities and items in pascal case (first letter of every word capitalized, with no spaces).
+* Shorten references with this naming schema:
+> * Omit all articles (a, of, the, ...).
+> * Use 3-4 letters of each word.
+> * If a reference has multiple variants, use a dash for the variant type (ie. 1-1, 1-2, 1-3, ...).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Contributing
 * [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc#contributing)
-* [aethel_event](https://github.com/Bam6561/AethelDataPack/wiki/aethel_event#contributing)
+* [aet_min](https://github.com/Bam6561/AethelDataPack/wiki/aet_min#contributing)
 * [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob#contributing)
 
 <p align="right"><a href="#top"> Back to Top </a></p>
