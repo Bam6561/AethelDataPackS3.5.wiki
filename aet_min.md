@@ -24,7 +24,7 @@
 
 * Predicate Structure: `aet_min/minigame/map/category/predicate`
 
-For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aethel_event/documentation.yaml).
+For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_min/documentation.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -65,7 +65,7 @@ For more details regarding an event, view the [documentation](https://github.com
 > * Arrange related commands into groups.
 > * Explain the logic with comments.
 
-3. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aethel_event/predicates).
+3. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/predicates).
 
 4. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_min/documentation.yaml) the details.
 > * Refer to the template as a guide.
