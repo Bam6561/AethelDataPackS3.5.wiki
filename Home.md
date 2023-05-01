@@ -44,10 +44,10 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 ### General
 * Name all files and folders in snake case (lowercase letters with an underscore serving as a word separator).
 * Name all tags and IDs that describe entities and items in pascal case (first letter of every word capitalized, with no spaces).
-* Shorten references with this naming schema:
+* Shorten references with this general naming schema:
 > * Omit all articles (a, of, the, ...).
-> * Use 3-4 letters of each word.
-> * If a reference has multiple variants, use a dash for the variant type (ie. 1-1, 1-2, 1-3, ...).
+> * Use 3-4 letters for each word.
+> * Use a dash for variants (ie. 1-1, 1-2, 1-3, ...).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
