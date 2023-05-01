@@ -30,14 +30,14 @@ For more details regarding an event, view the [documentation](https://github.com
 
 <!-- Minigames -->
 ## Minigames
-| Type | Description | Maps |
-|:-----|:------------|:-----|
-| Capture the Flag | Deliver the opposing team’s banner to your team’s banner spawn to score points. | Vulture Valley |
-| Creeperball | Kick the creeper into the opposing team’s net to score points. | Stadium |
-| Deathmatch | Last one standing in the arena wins. | Nylium Hills |
-| Hide and Seek | Evade the Seekers. Find the Hiders. | Headwater, PekoVille, Wyrmtooth |
-| King of the Hill | Control beacons as a team to score points. | Frostbite |
-| Parkour | Achieve the fastest time possible on the course. | Elements |
+| ID | Type | Description | Maps |
+|:---|:-----|:------------|:-----|
+| cap_flag | Capture the Flag | Deliver the opposing team’s banner to your team’s banner spawn to score points. | Vulture Valley |
+| cre_ball | Creeperball | Kick the creeper into the opposing team’s net to score points. | Stadium |
+| dea_mat | Deathmatch | Last one standing in the arena wins. | Nylium Hills |
+| hide_seek | Hide and Seek | Evade the Seekers. Find the Hiders. | Headwater, PekoVille, Wyrmtooth |
+| king_hill | King of the Hill | Control beacons as a team to score points. | Frostbite |
+| parkour | Parkour | Achieve the fastest time possible on the course. | Elements |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
