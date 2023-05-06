@@ -18,7 +18,7 @@
 
 <!-- ABSTRACT -->
 ## Abstract
-`aet_gen` contains all relevant data regarding commands either operators or players can run.
+`aet_gen` contains all relevant data regarding commands either operators, operators, or the server can run.
 
 ### Command
 
@@ -32,16 +32,24 @@ For more details regarding a command, view the [documentation](https://github.co
 ## Commands
 
 ### Operator
-| ID | Command |
-|:---|:------|
-| gset | God Set |
+| ID | Command | Description |
+|:---|:--------|:------------|
+| gset | God Set | Gears the user instantly with a god set. |
+
+<p align="right"><a href="#top"> Back to Top </a></p>
+
+### Passive
+| ID | Command | Description |
+|:---|:--------|:------------|
+| eve_hub_effects | Event Hub Effects | Resistance 5 and saturation to all players within the zone. |
+| tut_isl_effects | Tutorial Island Effects | Resistance 5 and saturation to all players within the zone. |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Trigger
-| ID | Command |
-|:---|:------|
-| unstuck | Unstuck |
+| ID | Command | Description |
+|:---|:--------|:------------|
+| unstuck | Unstuck | Teleports the user to a set location in Isladora. |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
