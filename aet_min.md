@@ -32,6 +32,7 @@ For more details regarding an event, view the [documentation](https://github.com
 ## Minigames
 | ID | Type | Description | Maps |
 |:---|:-----|:------------|:-----|
+| boat_race | Boat Race | Achieve the fastest time possible on the course using a boat. | Yoshi Drift |
 | cap_flag | Capture the Flag | Deliver the opposing team’s banner to your team’s banner spawn to score points. | Vulture Valley |
 | cre_ball | Creeperball | Kick the creeper into the opposing team’s net to score points. | Stadium |
 | dea_mat | Deathmatch | Last one standing in the arena wins. | Nylium Hills |
