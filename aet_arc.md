@@ -48,6 +48,7 @@ Solace & Vellichor
 | ID | Build |
 |:---|:------|
 | cat_isl | Catboy's Island |
+| spa_snow_val | Spartan's Snow Valley |
 | sup_isl | Super's Island |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
@@ -56,9 +57,9 @@ Solace & Vellichor
 Kalopsia, Sanctuary, & Mellifluous
 | ID | Build |
 |:---|:------|
-| aug_isl_2 | Augurey's Island II|
+| aug_isl_2 | Augurey's Island II |
 | nec_sad | Necron and Sadan |
-| que_mus_isl | Queen's Mushroom Island|
+| que_mus_isl | Queen's Mushroom Island |
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
