@@ -30,7 +30,7 @@
 ### Entity Type
 * Predicate Structure: `aet_mob:tags/entity_type/type`
 
-For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_mob/documentation.yaml).
+For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/mobs.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -120,7 +120,7 @@ For more details regarding a mob or entity type, view the [documentation](https:
 
 2. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_mob/functions) the `/summon` command.
 
-3. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_mob/documentation.yaml) the details.
+3. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/mobs.yaml) the details.
 > * Refer to the `entity` template as a guide.
 > * Exclude unused descriptors.
 > * Exclude Curse of Vanishing from documentation.
@@ -134,7 +134,7 @@ For more details regarding a mob or entity type, view the [documentation](https:
 
 2. [Add](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_mob/tags/entity_types) the list.
 
-3. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_mob/documentation.yaml) the details.
+3. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/mobs.yaml) the details.
 > * Refer to the `entity_types` template as a guide.
 > * Add the new entry to this wiki page.
 
