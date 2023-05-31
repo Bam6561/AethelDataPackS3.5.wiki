@@ -24,7 +24,7 @@
 
 * Predicate Structure: `aet_min/minigame/map/category/predicate`
 
-For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_min/documentation.yaml).
+For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/minigames.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -72,7 +72,7 @@ For more details regarding an event, view the [documentation](https://github.com
 
 3. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/predicates).
 
-4. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_min/documentation.yaml) the details.
+4. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/minigames.yaml) the details.
 > * Refer to the template as a guide.
 > * Exclude Curse of Vanishing and Curse of Binding from documentation.
 > * Add the new entry to this wiki page.
