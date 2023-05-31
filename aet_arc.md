@@ -25,7 +25,7 @@
 
 * Function Structure: `aet_arc:season/id`
 
-For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_arc/documentation.yaml).
+For more details regarding an archive, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/archived.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
