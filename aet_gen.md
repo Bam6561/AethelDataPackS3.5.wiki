@@ -24,7 +24,7 @@
 
 * Function Structure: `aet_gen:type/id`
 
-For more details regarding a command, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_gen/documentation.yaml).
+For more details regarding a command, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/general.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -59,7 +59,7 @@ For more details regarding a command, view the [documentation](https://github.co
 ### Command
 1. Create the function.
 
-2. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/aet_gen/documentation.yaml) the details.
+2. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/general.yaml) the details.
 > * Refer to the template as a guide.
 > * Add the new entry to this wiki page.
 
