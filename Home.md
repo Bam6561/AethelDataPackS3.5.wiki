@@ -14,9 +14,9 @@
 
 ## Welcome
 
-Welcome to the Aethel Data Pack wiki!
+Welcome to the Aethel S3.5 Data Pack wiki!
 
-Aethel Data Pack's namespaces are explained in detail on this wiki, along with guidelines on how to add content in a consistent format.
+Aethel S3.5 Data Pack's namespaces are explained in detail on this wiki, along with guidelines on how to add content in a consistent format.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -30,13 +30,13 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ## Namespaces
-* [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc)
+* [aet_arc](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_arc)
 > Previous seasons' builds
-* [aet_gen](https://github.com/Bam6561/AethelDataPack/wiki/aet_gen)
+* [aet_gen](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_gen)
 > General commands
-* [aet_min](https://github.com/Bam6561/AethelDataPack/wiki/aet_min) 
+* [aet_min](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_min) 
 > Minigame gameplay
-* [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob) 
+* [aet_mob](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_mob) 
 > Mob spawning, functionality, and grouping
 
 <p align="right"><a href="#top"> Back to Top </a></p>
@@ -54,9 +54,9 @@ Aethel Data Pack's namespaces are explained in detail on this wiki, along with g
 <p align="right"><a href="#top"> Back to Top </a></p>
 
 ### Contributing
-* [aet_arc](https://github.com/Bam6561/AethelDataPack/wiki/aet_arc#contributing)
-* [aet_gen](https://github.com/Bam6561/AethelDataPack/wiki/aet_gen#contributing)
-* [aet_min](https://github.com/Bam6561/AethelDataPack/wiki/aet_min#contributing)
-* [aet_mob](https://github.com/Bam6561/AethelDataPack/wiki/aet_mob#contributing)
+* [aet_arc](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_arc#contributing)
+* [aet_gen](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_gen#contributing)
+* [aet_min](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_min#contributing)
+* [aet_mob](https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/aet_mob#contributing)
 
 <p align="right"><a href="#top"> Back to Top </a></p>
