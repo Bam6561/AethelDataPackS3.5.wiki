@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
 <details open>
@@ -16,7 +16,7 @@
 
 <!-- ABSTRACT -->
 ## Abstract
-`aet_min` contains all relevant data regarding minigame gameplay. The namespace is only used in Aethel's events world.
+`aet_min` contains all relevant data regarding minigame gameplay. The namespace is only used in Aethel S3.5's events world.
 
 ### Minigame 
 
@@ -24,7 +24,7 @@
 
 * Predicate Structure: `aet_min/minigame/map/category/predicate`
 
-For more details regarding an event, view the [documentation](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/minigames.yaml).
+For more details regarding an event, view the [documentation](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/minigames.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -70,13 +70,13 @@ For more details regarding an event, view the [documentation](https://github.com
 > * Unless the game requires multiple scores tied to individual players, then use a single scoreboard for all its maps.
 > * Use a map’s name to create ids for each scoreboard value related to it (the first letter of each of its syllables).
 
-3. Add the [functions](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/functions) and [predicates](https://github.com/Bam6561/AethelDataPack/tree/main/data/aet_min/predicates).
+3. Add the [functions](https://github.com/Bam6561/Aethel_S3.5_DataPack/tree/main/data/aet_min/functions) and [predicates](https://github.com/Bam6561/Aethel_S3.5_DataPack/tree/main/data/aet_min/predicates).
 
-4. [Document](https://github.com/Bam6561/AethelDataPack/blob/main/data/%23documentation/minigames.yaml) the details.
+4. [Document](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/minigames.yaml) the details.
 > * Refer to the template as a guide.
 > * Exclude Curse of Vanishing and Curse of Binding from documentation.
 > * Add the new entry to this wiki page.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
