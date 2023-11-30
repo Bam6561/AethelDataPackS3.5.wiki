@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
 <details open>
@@ -36,4 +36,4 @@ To be added.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
