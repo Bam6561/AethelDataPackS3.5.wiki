@@ -19,7 +19,7 @@
 
 <!-- ABSTRACT -->
 ## Abstract
-`aet_arc` contains all relevant data regarding previous seasons' builds. The namespace is only used in Aethel's events world.
+`aet_arc` contains all relevant data regarding previous seasons' builds. The namespace is only used in Aethel S3.5's events world.
 
 ### Build
 
