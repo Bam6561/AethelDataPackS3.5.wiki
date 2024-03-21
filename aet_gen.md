@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPackS3.5/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
 <details open>
@@ -24,7 +24,7 @@
 
 * Function Structure: `aet_gen:type/id`
 
-For more details regarding a command, view the [documentation](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/general.yaml).
+For more details regarding a command, view the [documentation](https://github.com/Bam6561/AethelDataPackS3.5/blob/main/data/%23documentation/general.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -59,10 +59,10 @@ For more details regarding a command, view the [documentation](https://github.co
 ### Command
 1. Create the function.
 
-2. [Document](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/general.yaml) the details.
+2. [Document](https://github.com/Bam6561/AethelDataPackS3.5/blob/main/data/%23documentation/general.yaml) the details.
 > * Refer to the template as a guide.
 > * Add the new entry to this wiki page.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPackS3.5/wiki/"> Home </a></p>
