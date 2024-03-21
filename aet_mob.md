@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPackS3.5/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
 <details open>
@@ -30,7 +30,7 @@
 ### Entity Type
 * Predicate Structure: `aet_mob:tags/entity_type/type`
 
-For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/mobs.yaml).
+For more details regarding a mob or entity type, view the [documentation](https://github.com/Bam6561/AethelDataPackS3.5/blob/main/data/%23documentation/mobs.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -118,9 +118,9 @@ For more details regarding a mob or entity type, view the [documentation](https:
 > * Give the mob a unique item or block in their hand, off-hand, or helmet slot.
 > * Enchant all the mob's equipment with Curse of Vanishing.
 
-2. [Add](https://github.com/Bam6561/Aethel_S3.5_DataPack/tree/main/data/aet_mob/functions) the `/summon` command.
+2. [Add](https://github.com/Bam6561/AethelDataPackS3.5/tree/main/data/aet_mob/functions) the `/summon` command.
 
-3. [Document](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/mobs.yaml) the details.
+3. [Document](https://github.com/Bam6561/AethelDataPackS3.5/blob/main/data/%23documentation/mobs.yaml) the details.
 > * Refer to the `entity` template as a guide.
 > * Exclude unused descriptors.
 > * Exclude Curse of Vanishing from documentation.
@@ -132,12 +132,12 @@ For more details regarding a mob or entity type, view the [documentation](https:
 1. [Generate](https://misode.github.io/tags/entity-type/) a list of included entities.
 > * Exclude boss entities (elder guardians, wardens, withers, ender dragons).
 
-2. [Add](https://github.com/Bam6561/Aethel_S3.5_DataPack/tree/main/data/aet_mob/tags/entity_types) the list.
+2. [Add](https://github.com/Bam6561/AethelDataPackS3.5/tree/main/data/aet_mob/tags/entity_types) the list.
 
-3. [Document](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/mobs.yaml) the details.
+3. [Document](https://github.com/Bam6561/AethelDataPackS3.5/blob/main/data/%23documentation/mobs.yaml) the details.
 > * Refer to the `entity_types` template as a guide.
 > * Add the new entry to this wiki page.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPackS3.5/wiki/"> Home </a></p>
