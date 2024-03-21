@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPackS3.5/wiki/"> Home </a></p>
 
 <!-- TABLE OF CONTENTS -->
 <details open>
@@ -21,7 +21,7 @@
 * Function Structure: `aet_item/type/id`
 * Predicate Structure: `aet_item/type/id`
 
-For more details regarding an item, view the [documentation](https://github.com/Bam6561/Aethel_S3.5_DataPack/blob/main/data/%23documentation/items.yaml).
+For more details regarding an item, view the [documentation](https://github.com/Bam6561/AethelDataPackS3.5/blob/main/data/%23documentation/items.yaml).
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
@@ -37,4 +37,4 @@ To be added.
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-<p align="center"><a href="https://github.com/Bam6561/Aethel_S3.5_DataPack/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelDataPackS3.5/wiki/"> Home </a></p>
